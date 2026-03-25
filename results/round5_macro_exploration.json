@@ -1,0 +1,196 @@
+{
+  "baseline_hard_filter": {
+    "buckets": {
+      "m2_m1_scissors": {
+        "median": 4.6000000000000005,
+        "high": {
+          "annualized_return": 0.1770806909535394,
+          "annualized_volatility": 0.21359391423136653,
+          "sharpe": 1.0961151594109244,
+          "max_drawdown": -0.09126458902559753,
+          "avg_period_return": 0.07889642154430376
+        },
+        "low": {
+          "annualized_return": 0.06308644146326925,
+          "annualized_volatility": 0.21085110687036807,
+          "sharpe": 0.7573501625678548,
+          "max_drawdown": -0.20142544590412592,
+          "avg_period_return": 0.04856268856798158
+        }
+      },
+      "us_minus_cn_2y": {
+        "median": -0.5501999999999998,
+        "high": {
+          "annualized_return": 0.1154459013841278,
+          "annualized_volatility": 0.20822283755101414,
+          "sharpe": 1.025247977160726,
+          "max_drawdown": -0.09126458902559753,
+          "avg_period_return": 0.07603398791704023
+        },
+        "low": {
+          "annualized_return": 0.08984552071471574,
+          "annualized_volatility": 0.20663088873640204,
+          "sharpe": 0.6539386227810838,
+          "max_drawdown": -0.18873027827776478,
+          "avg_period_return": 0.04607338601322691
+        }
+      },
+      "cn_minus_us_2y": {
+        "median": 0.5501999999999998,
+        "high": {
+          "annualized_return": 0.09674421308570946,
+          "annualized_volatility": 0.19769771280859558,
+          "sharpe": 0.6699034686135651,
+          "max_drawdown": -0.16275552281042738,
+          "avg_period_return": 0.04490205469588088
+        },
+        "low": {
+          "annualized_return": 0.11069670619362815,
+          "annualized_volatility": 0.21596841229973546,
+          "sharpe": 1.03041163994731,
+          "max_drawdown": -0.09126458902559753,
+          "avg_period_return": 0.08003549498176439
+        }
+      }
+    },
+    "overlays": {
+      "baseline": {
+        "annualized_return": 0.18665830372005177,
+        "annualized_volatility": 0.21001979165164456,
+        "sharpe": 0.9531798143571427,
+        "max_drawdown": -0.20142544590412592,
+        "avg_period_return": 0.06429129085200048,
+        "avg_exposure": 1.0
+      },
+      "m2m1_75": {
+        "annualized_return": 0.17066524245237247,
+        "annualized_volatility": 0.190581387531915,
+        "sharpe": 0.954894966135104,
+        "max_drawdown": -0.1538728501805957,
+        "avg_period_return": 0.0584457820428916,
+        "avg_exposure": 0.8796296296296297
+      },
+      "us2y_75": {
+        "annualized_return": 0.16556942102535888,
+        "annualized_volatility": 0.18568931805685668,
+        "sharpe": 0.9502192644960227,
+        "max_drawdown": -0.1538728501805957,
+        "avg_period_return": 0.0566666890186715,
+        "avg_exposure": 0.8611111111111112
+      },
+      "either_75": {
+        "annualized_return": 0.1808669856957319,
+        "annualized_volatility": 0.19740872283185537,
+        "sharpe": 0.9748388793041233,
+        "max_drawdown": -0.1538728501805957,
+        "avg_period_return": 0.061803954802870244,
+        "avg_exposure": 0.9074074074074074
+      },
+      "score_100_95_75": {
+        "annualized_return": 0.17584101740392555,
+        "annualized_volatility": 0.19318258065473093,
+        "sharpe": 0.9687787232589699,
+        "max_drawdown": -0.1538728501805957,
+        "avg_period_return": 0.060104867094034765,
+        "avg_exposure": 0.8925925925925925
+      }
+    }
+  },
+  "round4_best": {
+    "buckets": {
+      "m2_m1_scissors": {
+        "median": 4.6000000000000005,
+        "high": {
+          "annualized_return": 0.1705248161401276,
+          "annualized_volatility": 0.1996634487038792,
+          "sharpe": 1.121336514591974,
+          "max_drawdown": -0.07271861214899589,
+          "avg_period_return": 0.07544783459261814
+        },
+        "low": {
+          "annualized_return": 0.05402634240393622,
+          "annualized_volatility": 0.17024913346430565,
+          "sharpe": 0.7811936209354471,
+          "max_drawdown": -0.1508459462096432,
+          "avg_period_return": 0.04044582633031081
+        }
+      },
+      "us_minus_cn_2y": {
+        "median": -0.5501999999999998,
+        "high": {
+          "annualized_return": 0.10208380489488555,
+          "annualized_volatility": 0.1791419601368795,
+          "sharpe": 1.0420205213028888,
+          "max_drawdown": -0.07271861214899589,
+          "avg_period_return": 0.06648506254678584
+        },
+        "low": {
+          "annualized_return": 0.08270872959735631,
+          "annualized_volatility": 0.18294024265767836,
+          "sharpe": 0.6652604626185338,
+          "max_drawdown": -0.1410098002855401,
+          "avg_period_return": 0.041497206580938896
+        }
+      },
+      "cn_minus_us_2y": {
+        "median": 0.5501999999999998,
+        "high": {
+          "annualized_return": 0.08927335593503294,
+          "annualized_volatility": 0.17500512814389046,
+          "sharpe": 0.6841514605483343,
+          "max_drawdown": -0.11468048829742361,
+          "avg_period_return": 0.04059339516536307
+        },
+        "low": {
+          "annualized_return": 0.09758829232476152,
+          "annualized_volatility": 0.18592818544021986,
+          "sharpe": 1.0429695876645806,
+          "max_drawdown": -0.07271861214899589,
+          "avg_period_return": 0.06974266190612737
+        }
+      }
+    },
+    "overlays": {
+      "baseline": {
+        "annualized_return": 0.17212128553875994,
+        "annualized_volatility": 0.18593473099847296,
+        "sharpe": 0.9812576829489935,
+        "max_drawdown": -0.1508459462096432,
+        "avg_period_return": 0.05859501579965535,
+        "avg_exposure": 1.0
+      },
+      "m2m1_75": {
+        "annualized_return": 0.15813526075742557,
+        "annualized_volatility": 0.17228943447073614,
+        "sharpe": 0.9709863282787888,
+        "max_drawdown": -0.11466667490029192,
+        "avg_period_return": 0.053726536704340154,
+        "avg_exposure": 0.8796296296296297
+      },
+      "us2y_75": {
+        "annualized_return": 0.15150816354807017,
+        "annualized_volatility": 0.16290315474987735,
+        "sharpe": 0.981192499344699,
+        "max_drawdown": -0.11466667490029192,
+        "avg_period_return": 0.05133349102160661,
+        "avg_exposure": 0.8611111111111112
+      },
+      "either_75": {
+        "annualized_return": 0.16619124060533674,
+        "annualized_volatility": 0.17609351703569193,
+        "sharpe": 0.9956330969434577,
+        "max_drawdown": -0.11466667490029192,
+        "avg_period_return": 0.05630666151366716,
+        "avg_exposure": 0.9074074074074074
+      },
+      "score_100_95_75": {
+        "annualized_return": 0.16170268227723028,
+        "annualized_volatility": 0.17224822063458028,
+        "sharpe": 0.9905514692098991,
+        "max_drawdown": -0.11466667490029192,
+        "avg_period_return": 0.05479600245338964,
+        "avg_exposure": 0.8925925925925925
+      }
+    }
+  }
+}

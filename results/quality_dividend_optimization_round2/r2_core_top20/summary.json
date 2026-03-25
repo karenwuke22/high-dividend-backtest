@@ -1,0 +1,89 @@
+{
+  "metrics": {
+    "annualized_return": 0.17648890820036467,
+    "annualized_volatility": 0.19386656170133132,
+    "sharpe": 0.9096080270307106,
+    "max_drawdown": -0.24884897750539103,
+    "total_return": 2.9528961052758516
+  },
+  "yearly_returns": [
+    {
+      "year": "2017",
+      "return": 0.11652989862308094
+    },
+    {
+      "year": "2018",
+      "return": -0.17282626644110988
+    },
+    {
+      "year": "2019",
+      "return": 0.25311373536686776
+    },
+    {
+      "year": "2020",
+      "return": 0.20810034017509937
+    },
+    {
+      "year": "2021",
+      "return": 0.3581527651263934
+    },
+    {
+      "year": "2022",
+      "return": -0.01445735477999055
+    },
+    {
+      "year": "2023",
+      "return": 0.2647833286133492
+    },
+    {
+      "year": "2024",
+      "return": 0.18044756821367125
+    },
+    {
+      "year": "2025",
+      "return": 0.34693137364109794
+    },
+    {
+      "year": "2026",
+      "return": 0.05032200391491903
+    }
+  ],
+  "rebalance_count": 27,
+  "executed_rebalance_count": 27,
+  "skipped_rebalance_dates": [],
+  "price_db": "market_data/market_data_merged.sqlite3",
+  "settings": {
+    "top_n": 20,
+    "payout_min": 30.0,
+    "revenue_growth_min": 0.0,
+    "revenue_growth_cap": 25.0,
+    "eps_growth_min": 0.0,
+    "eps_growth_cap": 80.0,
+    "roe_min": 8.0,
+    "roe_max": 20.0,
+    "roe_change_min": -0.05,
+    "roe_change_max": 0.15,
+    "price_vol_exclude_quantile": 0.8,
+    "roe_vol_exclude_quantile": 0.8,
+    "vol_score_target_quantile": 0.35,
+    "vol_score_half_width": 0.35,
+    "execution_lag_days": 1,
+    "buy_cost_bps": 0.0,
+    "sell_cost_bps": 0.0,
+    "entry_slippage_bps": 0.0,
+    "exit_slippage_bps": 0.0,
+    "primary_data_dir": "高质量股息数据_补列修复",
+    "fallback_data_dir": "高质量股息数据"
+  },
+  "unavailable_requested_factors": [
+    {
+      "factor": "dividend_stability_3y",
+      "reason": "current workbooks do not include 3-year per-share dividend history"
+    },
+    {
+      "factor": "dividend_coverage_cashflow",
+      "reason": "current workbooks and sqlite price databases do not include operating cash flow, cash dividend, or FCF fields"
+    }
+  ],
+  "implemented_profit_growth_proxy": "eps_growth_latest is used as the available proxy for 扣非净利润增速"
+}

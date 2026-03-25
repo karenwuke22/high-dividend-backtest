@@ -1,0 +1,36 @@
+{
+  "metrics": {
+    "annualized_return": 0.2176494324988929,
+    "annualized_volatility": 0.19129216932504076,
+    "sharpe": 1.100044152944182,
+    "max_drawdown": -0.17815922069238577,
+    "total_return": 0.7173027694830882
+  },
+  "yearly_returns": [
+    {
+      "year": "2023",
+      "return": 0.036961653439730346
+    },
+    {
+      "year": "2024",
+      "return": 0.18965244853031193
+    },
+    {
+      "year": "2025",
+      "return": 0.341148858294537
+    },
+    {
+      "year": "2026",
+      "return": 0.03797546173184396
+    }
+  ],
+  "settings": {
+    "top_n": 25,
+    "keep_rank": 40,
+    "revenue_growth_cap": 30.0,
+    "eps_growth_cap": 100.0,
+    "aug_revenue_growth_cap": 18.0,
+    "aug_eps_growth_cap": 50.0,
+    "roe_change_max": 0.12
+  }
+}

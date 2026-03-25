@@ -1,0 +1,21 @@
+{
+  "combo_metrics": {
+    "annualized_return": 0.27208140998878383,
+    "annualized_volatility": 0.17091825328265334,
+    "sharpe": 1.4943039715943645,
+    "max_drawdown": -0.15322046000901302,
+    "total_return": 6.837599804877913
+  },
+  "weights": {
+    "quality_dividend": 0.5,
+    "策略1": 0.5
+  },
+  "alignment": "union_cash",
+  "start_date": "2017-05-02",
+  "end_date": "2026-03-20",
+  "nav_points": 2156,
+  "components": [
+    "quality_dividend",
+    "策略1"
+  ]
+}

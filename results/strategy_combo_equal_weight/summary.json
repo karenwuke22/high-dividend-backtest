@@ -1,0 +1,25 @@
+{
+  "combo_metrics": {
+    "annualized_return": 0.3573952870579662,
+    "annualized_volatility": 0.1648682069528978,
+    "sharpe": 1.937127227375768,
+    "max_drawdown": -0.12575280422914725,
+    "total_return": 9.860421623460157
+  },
+  "weights": {
+    "quality_dividend": 0.25,
+    "策略1": 0.25,
+    "策略2": 0.25,
+    "策略3": 0.25
+  },
+  "alignment": "intersection",
+  "start_date": "2018-01-02",
+  "end_date": "2026-03-20",
+  "nav_points": 1967,
+  "components": [
+    "quality_dividend",
+    "策略1",
+    "策略2",
+    "策略3"
+  ]
+}

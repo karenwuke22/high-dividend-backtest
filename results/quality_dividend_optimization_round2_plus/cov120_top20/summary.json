@@ -1,0 +1,66 @@
+{
+  "metrics": {
+    "annualized_return": 0.168719725011657,
+    "annualized_volatility": 0.18509043425566085,
+    "sharpe": 0.9205195523478082,
+    "max_drawdown": -0.2867633041835056,
+    "total_return": 2.737511748323001
+  },
+  "yearly_returns": [
+    {
+      "year": "2017",
+      "return": 0.12201797262586322
+    },
+    {
+      "year": "2018",
+      "return": -0.19716962544196703
+    },
+    {
+      "year": "2019",
+      "return": 0.3126789381358037
+    },
+    {
+      "year": "2020",
+      "return": 0.15167845511486178
+    },
+    {
+      "year": "2021",
+      "return": 0.25299225549521953
+    },
+    {
+      "year": "2022",
+      "return": 0.091207821793575
+    },
+    {
+      "year": "2023",
+      "return": 0.17387232699035704
+    },
+    {
+      "year": "2024",
+      "return": 0.19223653424092024
+    },
+    {
+      "year": "2025",
+      "return": 0.3447658738997035
+    },
+    {
+      "year": "2026",
+      "return": 0.06655528217159934
+    }
+  ],
+  "rebalance_count": 27,
+  "executed_rebalance_count": 27,
+  "settings": {
+    "top_n": 20,
+    "coverage_min": 1.2,
+    "dividend_drawdown_max": 0.05,
+    "supplement_workbook": "高质量股息数据/优化补充数据.xlsx",
+    "revenue_growth_cap": 25.0,
+    "eps_growth_cap": 80.0,
+    "roe_min": 8.0,
+    "roe_max": 20.0,
+    "roe_change_min": -0.05,
+    "roe_change_max": 0.15
+  },
+  "profit_growth_note": "eps_growth_latest is still used as the available proxy for 扣非净利润增速"
+}

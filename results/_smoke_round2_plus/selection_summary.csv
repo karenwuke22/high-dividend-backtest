@@ -1,0 +1,7 @@
+﻿rebalance_date,source_file,selection_mode,is_valid,invalid_reasons,selected_count,step1_payout_ratio_gt_30_count,step2_dividend_yield_top_30pct_for_3_periods_count,step3_revenue_growth_between_0_and_cap_count,step4_eps_growth_proxy_between_0_and_cap_count,step5_roe_change_between_bounds_count,step6_roe_between_bounds_count,step7_dividend_stability_pass_count,step8_dividend_coverage_gt_min_count,step9_price_volatility_not_top_bucket_count,step10_roe_volatility_not_top_bucket_count,step11_scored_pool_count,step12_top_n_selected_count
+20230430,高质量股息数据/20230430.xlsx,round2_plus_score_top_n,True,,25,2291,374,194,105,77,63,47,38,38,38,38,25
+20230831,高质量股息数据_补列修复/20230831.xlsx,round2_plus_score_top_n,True,,25,2291,362,156,108,85,70,47,42,42,42,42,25
+20231031,高质量股息数据_补列修复/20231031.xlsx,round2_plus_score_top_n,True,,25,2291,360,168,109,87,70,44,38,38,36,36,25
+20240430,高质量股息数据_补列修复/20240430.xlsx,round2_plus_score_top_n,True,,25,2894,489,267,179,129,101,69,60,58,56,56,25
+20240831,高质量股息数据_补列修复/20240831.xlsx,round2_plus_score_top_n,True,,25,2894,460,210,122,95,73,44,37,36,34,34,25
+20241031,高质量股息数据_补列修复/20241031.xlsx,round2_plus_score_top_n,True,,25,2894,455,193,106,78,60,44,42,40,40,40,25

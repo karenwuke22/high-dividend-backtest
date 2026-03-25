@@ -1,0 +1,65 @@
+{
+  "metrics": {
+    "annualized_return": 0.22908657109344088,
+    "annualized_volatility": 0.20351672872314522,
+    "sharpe": 1.1446848178386093,
+    "max_drawdown": -0.21219674398838395,
+    "total_return": 0.7619611020528527
+  },
+  "yearly_returns": [
+    {
+      "year": "2023",
+      "return": 0.06614622404818338
+    },
+    {
+      "year": "2024",
+      "return": 0.18044756821367103
+    },
+    {
+      "year": "2025",
+      "return": 0.29149427260898886
+    },
+    {
+      "year": "2026",
+      "return": 0.08402764299977195
+    }
+  ],
+  "rebalance_count": 6,
+  "executed_rebalance_count": 6,
+  "skipped_rebalance_dates": [],
+  "price_db": "market_data/market_data_merged.sqlite3",
+  "settings": {
+    "top_n": 20,
+    "payout_min": 30.0,
+    "revenue_growth_min": 0.0,
+    "revenue_growth_cap": 25.0,
+    "eps_growth_min": 0.0,
+    "eps_growth_cap": 80.0,
+    "roe_min": 8.0,
+    "roe_max": 20.0,
+    "roe_change_min": -0.05,
+    "roe_change_max": 0.15,
+    "price_vol_exclude_quantile": 0.8,
+    "roe_vol_exclude_quantile": 0.8,
+    "vol_score_target_quantile": 0.35,
+    "vol_score_half_width": 0.35,
+    "execution_lag_days": 1,
+    "buy_cost_bps": 0.0,
+    "sell_cost_bps": 0.0,
+    "entry_slippage_bps": 0.0,
+    "exit_slippage_bps": 0.0,
+    "primary_data_dir": "高质量股息数据_补列修复",
+    "fallback_data_dir": "高质量股息数据"
+  },
+  "unavailable_requested_factors": [
+    {
+      "factor": "dividend_stability_3y",
+      "reason": "current workbooks do not include 3-year per-share dividend history"
+    },
+    {
+      "factor": "dividend_coverage_cashflow",
+      "reason": "current workbooks and sqlite price databases do not include operating cash flow, cash dividend, or FCF fields"
+    }
+  ],
+  "implemented_profit_growth_proxy": "eps_growth_latest is used as the available proxy for 扣非净利润增速"
+}

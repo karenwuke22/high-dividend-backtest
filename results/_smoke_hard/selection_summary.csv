@@ -1,0 +1,7 @@
+﻿rebalance_date,source_file,selection_mode,is_valid,invalid_reasons,selected_count,step1_payout_ratio_gt_30_count,step2_dividend_yield_top_30pct_for_3_periods_count,step3_roe_top_40pct_and_change_gt_neg_5pct_count,step4_roe_volatility_bottom_50pct_count,step5_price_volatility_bottom_30pct_count,step6_revenue_growth_gt_0_count,step7_eps_growth_between_0_and_400_count,step8_np2y_growth_change_gt_neg_10pct_count,step9_eps_growth_change_gt_neg_10pct_count,step10_pe_between_0_and_50_if_present_count
+20240430,高质量股息数据_补列修复/20240430.xlsx,hard_filter,True,,22,2894,489,240,162,95,68,61,35,22,22
+20240831,高质量股息数据_补列修复/20240831.xlsx,hard_filter,True,,8,2894,460,264,180,102,65,43,20,8,8
+20241031,高质量股息数据_补列修复/20241031.xlsx,hard_filter,True,,10,2894,455,176,121,73,45,32,16,10,10
+20250430,高质量股息数据/20250430.xlsx,hard_filter,True,,9,2569,504,243,147,80,52,31,21,9,9
+20250831,高质量股息数据_补列修复/20250831.xlsx,hard_filter,True,,3,2569,484,291,176,105,52,33,11,3,3
+20251031,高质量股息数据/20251031.xlsx,hard_filter,True,,11,2569,476,224,135,83,50,34,17,11,11

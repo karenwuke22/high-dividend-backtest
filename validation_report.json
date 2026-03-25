@@ -1,0 +1,249 @@
+{
+  "ok_count": 27,
+  "risk_count": 0,
+  "files": [
+    {
+      "file": "20170430.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20170831.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20171031.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20180430.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20180831.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20181031.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20190430.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20190831.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20191031.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20200430.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20200831.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20201031.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20210430.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20210831.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20211031.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20220430.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20220831.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20221031.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20230430.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20230831.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20231031.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20240430.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20240831.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20241031.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20250430.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20250831.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    },
+    {
+      "file": "20251031.xlsx",
+      "row_count": 5492,
+      "column_count": 22,
+      "duplicate_headers": [],
+      "order_mismatches": [],
+      "code_issue": null,
+      "status": "OK"
+    }
+  ]
+}

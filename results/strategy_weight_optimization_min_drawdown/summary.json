@@ -1,0 +1,9 @@
+{
+  "alignment": "union_cash",
+  "coarse_step": 5,
+  "fine_step": 1,
+  "top_k": 12,
+  "objective": "min_drawdown",
+  "combination_count": 11,
+  "output_dir": "results/strategy_weight_optimization_min_drawdown"
+}

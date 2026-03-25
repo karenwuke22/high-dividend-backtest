@@ -1,0 +1,74 @@
+[
+  {
+    "variant": "baseline_hard_filter",
+    "overlay_mode": "baseline_full",
+    "april_event_tilt_multiplier": 1.0,
+    "annualized_return": 0.21776369095705084,
+    "annualized_volatility": 0.20835384351384467,
+    "sharpe": 0.9677676079869392,
+    "max_drawdown": -0.27523337143576276,
+    "total_return": 4.291158654975967,
+    "avg_exposure": 1.0,
+    "avg_april_tilted_count": 0.0
+  },
+  {
+    "variant": "overlay_cgb_75",
+    "overlay_mode": "low_10y_and_steep_75",
+    "april_event_tilt_multiplier": 1.0,
+    "annualized_return": 0.19170408869148914,
+    "annualized_volatility": 0.17529170865183388,
+    "sharpe": 1.0049399269095376,
+    "max_drawdown": -0.21358969989874865,
+    "total_return": 3.406632543732435,
+    "avg_exposure": 0.8240740740740741,
+    "avg_april_tilted_count": 0.0
+  },
+  {
+    "variant": "april_event_tilt_150",
+    "overlay_mode": "baseline_full",
+    "april_event_tilt_multiplier": 1.5,
+    "annualized_return": 0.22270999507500377,
+    "annualized_volatility": 0.20945908627206788,
+    "sharpe": 0.9825374949928352,
+    "max_drawdown": -0.2736360998205758,
+    "total_return": 4.475675357604643,
+    "avg_exposure": 1.0,
+    "avg_april_tilted_count": 1.1111111111111112
+  },
+  {
+    "variant": "april_event_tilt_200",
+    "overlay_mode": "baseline_full",
+    "april_event_tilt_multiplier": 2.0,
+    "annualized_return": 0.22631941377141906,
+    "annualized_volatility": 0.21059101962885085,
+    "sharpe": 0.9921439335860102,
+    "max_drawdown": -0.27225663797109534,
+    "total_return": 4.613878550852507,
+    "avg_exposure": 1.0,
+    "avg_april_tilted_count": 1.1111111111111112
+  },
+  {
+    "variant": "overlay_cgb_75_april_tilt_150",
+    "overlay_mode": "low_10y_and_steep_75",
+    "april_event_tilt_multiplier": 1.5,
+    "annualized_return": 0.19606510451303438,
+    "annualized_volatility": 0.17629334822748471,
+    "sharpe": 1.0203526666052076,
+    "max_drawdown": -0.21231403654950076,
+    "total_return": 3.5448746507578717,
+    "avg_exposure": 0.8240740740740741,
+    "avg_april_tilted_count": 1.1111111111111112
+  },
+  {
+    "variant": "overlay_cgb_75_april_tilt_200",
+    "overlay_mode": "low_10y_and_steep_75",
+    "april_event_tilt_multiplier": 2.0,
+    "annualized_return": 0.19926744629320892,
+    "annualized_volatility": 0.17730719997952474,
+    "sharpe": 1.030384382856845,
+    "max_drawdown": -0.21121232729333217,
+    "total_return": 3.6488082703412985,
+    "avg_exposure": 0.8240740740740741,
+    "avg_april_tilted_count": 1.1111111111111112
+  }
+]

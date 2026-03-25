@@ -1,0 +1,38 @@
+{
+  "metrics": {
+    "annualized_return": 0.22536330131094462,
+    "annualized_volatility": 0.20359356296538036,
+    "sharpe": 1.0711868047786735,
+    "max_drawdown": -0.18856337731001083,
+    "total_return": 0.43752642986240975
+  },
+  "yearly_returns": [
+    {
+      "year": "2024",
+      "return": -0.001670255220587502
+    },
+    {
+      "year": "2025",
+      "return": 0.3192521863124482
+    },
+    {
+      "year": "2026",
+      "return": 0.0914755327894885
+    }
+  ],
+  "rebalance_count": 6,
+  "executed_rebalance_count": 6,
+  "skipped_rebalance_dates": [],
+  "price_db": "market_data/market_data_merged.sqlite3",
+  "settings": {
+    "selection_mode": "score_top_n",
+    "top_n": 25,
+    "execution_lag_days": 1,
+    "buy_cost_bps": 0.0,
+    "sell_cost_bps": 0.0,
+    "entry_slippage_bps": 0.0,
+    "exit_slippage_bps": 0.0,
+    "primary_data_dir": "高质量股息数据_补列修复",
+    "fallback_data_dir": "高质量股息数据"
+  }
+}

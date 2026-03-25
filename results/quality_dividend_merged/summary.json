@@ -1,0 +1,55 @@
+{
+  "metrics": {
+    "annualized_return": 0.21131167525279504,
+    "annualized_volatility": 0.1872991057025506,
+    "sharpe": 1.0540301666737704,
+    "max_drawdown": -0.24591751283345054,
+    "total_return": 4.05872406574227
+  },
+  "yearly_returns": [
+    {
+      "year": "2017",
+      "return": 0.19660967653410344
+    },
+    {
+      "year": "2018",
+      "return": -0.1677639517692806
+    },
+    {
+      "year": "2019",
+      "return": 0.384982314252869
+    },
+    {
+      "year": "2020",
+      "return": 0.20777422872329088
+    },
+    {
+      "year": "2021",
+      "return": 0.09958595171055595
+    },
+    {
+      "year": "2022",
+      "return": 0.2200290684801096
+    },
+    {
+      "year": "2023",
+      "return": 0.19005244592537385
+    },
+    {
+      "year": "2024",
+      "return": 0.25453924948466744
+    },
+    {
+      "year": "2025",
+      "return": 0.4272938511703448
+    },
+    {
+      "year": "2026",
+      "return": 0.06230410749667037
+    }
+  ],
+  "rebalance_count": 27,
+  "executed_rebalance_count": 27,
+  "skipped_rebalance_dates": [],
+  "price_db": "market_data/market_data_merged.sqlite3"
+}

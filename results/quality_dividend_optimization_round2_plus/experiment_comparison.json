@@ -1,0 +1,60 @@
+{
+  "experiments": [
+    {
+      "name": "cov120_top25",
+      "coverage_min": 1.2,
+      "top_n": 25,
+      "annualized_return": 0.1738309716044184,
+      "annualized_volatility": 0.1818291865645418,
+      "sharpe": 0.9299766378563358,
+      "max_drawdown": -0.26748275957522094,
+      "total_return": 2.8780102954050197,
+      "avg_selected_count": 23.11111111111111,
+      "avg_turnover_prev_base": 0.5468364327979713,
+      "period_win_rate": 0.5925925925925926,
+      "output_dir": "results/quality_dividend_optimization_round2_plus/cov120_top25"
+    },
+    {
+      "name": "cov120_top20",
+      "coverage_min": 1.2,
+      "top_n": 20,
+      "annualized_return": 0.168719725011657,
+      "annualized_volatility": 0.18509043425566085,
+      "sharpe": 0.9205195523478082,
+      "max_drawdown": -0.2867633041835056,
+      "total_return": 2.737511748323001,
+      "avg_selected_count": 19.296296296296298,
+      "avg_turnover_prev_base": 0.5584976988823143,
+      "period_win_rate": 0.6296296296296297,
+      "output_dir": "results/quality_dividend_optimization_round2_plus/cov120_top20"
+    },
+    {
+      "name": "cov100_top25",
+      "coverage_min": 1.0,
+      "top_n": 25,
+      "annualized_return": 0.1659163762772382,
+      "annualized_volatility": 0.18231921588258307,
+      "sharpe": 0.8923852137338082,
+      "max_drawdown": -0.27013651344443435,
+      "total_return": 2.6623752057041585,
+      "avg_selected_count": 23.333333333333332,
+      "avg_turnover_prev_base": 0.5462378646994032,
+      "period_win_rate": 0.6296296296296297,
+      "output_dir": "results/quality_dividend_optimization_round2_plus/cov100_top25"
+    },
+    {
+      "name": "cov100_top20",
+      "coverage_min": 1.0,
+      "top_n": 20,
+      "annualized_return": 0.16094322150485696,
+      "annualized_volatility": 0.18717421421665748,
+      "sharpe": 0.8476855565665635,
+      "max_drawdown": -0.28000125892109273,
+      "total_return": 2.532354486478323,
+      "avg_selected_count": 19.37037037037037,
+      "avg_turnover_prev_base": 0.5667981591058514,
+      "period_win_rate": 0.7037037037037037,
+      "output_dir": "results/quality_dividend_optimization_round2_plus/cov100_top20"
+    }
+  ]
+}

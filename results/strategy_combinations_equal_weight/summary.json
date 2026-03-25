@@ -1,0 +1,11 @@
+{
+  "strategy_names": [
+    "高股息",
+    "etf轮动",
+    "中信",
+    "小市值"
+  ],
+  "alignment": "union_cash",
+  "combination_count": 15,
+  "output_dir": "results/strategy_combinations_equal_weight"
+}

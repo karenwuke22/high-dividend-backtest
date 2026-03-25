@@ -1,0 +1,52 @@
+{
+  "experiments": [
+    {
+      "name": "r2_core_top25",
+      "annualized_return": 0.18472881452349665,
+      "annualized_volatility": 0.19383638018286897,
+      "sharpe": 0.9497979611933612,
+      "max_drawdown": -0.2298431663230599,
+      "total_return": 3.193219151380557,
+      "avg_selected_count": 24.88888888888889,
+      "avg_turnover_prev_base": 0.5817016317016317,
+      "period_win_rate": 0.7037037037037037,
+      "output_dir": "results/quality_dividend_optimization_round2/r2_core_top25"
+    },
+    {
+      "name": "r2_relaxed_growth_top25",
+      "annualized_return": 0.18293919865260766,
+      "annualized_volatility": 0.19449603843361596,
+      "sharpe": 0.949028712242024,
+      "max_drawdown": -0.22347426021693262,
+      "total_return": 3.139956031110967,
+      "avg_selected_count": 24.925925925925927,
+      "avg_turnover_prev_base": 0.5792447045707916,
+      "period_win_rate": 0.7037037037037037,
+      "output_dir": "results/quality_dividend_optimization_round2/r2_relaxed_growth_top25"
+    },
+    {
+      "name": "r2_relaxed_growth_top20",
+      "annualized_return": 0.1856292303655629,
+      "annualized_volatility": 0.19630731419852826,
+      "sharpe": 0.9422817370770435,
+      "max_drawdown": -0.2485274466766898,
+      "total_return": 3.2202453821175867,
+      "avg_selected_count": 20.0,
+      "avg_turnover_prev_base": 0.5942307692307692,
+      "period_win_rate": 0.6666666666666666,
+      "output_dir": "results/quality_dividend_optimization_round2/r2_relaxed_growth_top20"
+    },
+    {
+      "name": "r2_core_top20",
+      "annualized_return": 0.17648890820036467,
+      "annualized_volatility": 0.19386656170133132,
+      "sharpe": 0.9096080270307106,
+      "max_drawdown": -0.24884897750539103,
+      "total_return": 2.9528961052758516,
+      "avg_selected_count": 20.0,
+      "avg_turnover_prev_base": 0.5980769230769231,
+      "period_win_rate": 0.6296296296296297,
+      "output_dir": "results/quality_dividend_optimization_round2/r2_core_top20"
+    }
+  ]
+}

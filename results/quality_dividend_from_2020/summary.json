@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "annualized_return": 0.27562298571514954,
+    "annualized_volatility": 0.1819409966074275,
+    "sharpe": 1.3675426623703522,
+    "max_drawdown": -0.16184754785489452,
+    "total_return": 2.896750298373281
+  },
+  "yearly_returns": [
+    {
+      "year": "2020",
+      "return": 0.28318893585080396
+    },
+    {
+      "year": "2021",
+      "return": 0.09958595171055595
+    },
+    {
+      "year": "2022",
+      "return": 0.22002906848011006
+    },
+    {
+      "year": "2023",
+      "return": 0.1900524459253743
+    },
+    {
+      "year": "2024",
+      "return": 0.2545392494846668
+    },
+    {
+      "year": "2025",
+      "return": 0.4272938511703448
+    },
+    {
+      "year": "2026",
+      "return": 0.06230410749667037
+    }
+  ],
+  "rebalance_count": 18,
+  "executed_rebalance_count": 18,
+  "skipped_rebalance_dates": [],
+  "price_db": "market_data/market_data_merged.sqlite3"
+}

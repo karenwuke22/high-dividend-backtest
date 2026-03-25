@@ -1,0 +1,66 @@
+{
+  "metrics": {
+    "annualized_return": 0.21776369095705084,
+    "annualized_volatility": 0.2083538435138447,
+    "sharpe": 0.9677676079869387,
+    "max_drawdown": -0.27523337143576354,
+    "total_return": 4.291158654975968
+  },
+  "yearly_returns": [
+    {
+      "year": "2017",
+      "return": 0.19211947637255555
+    },
+    {
+      "year": "2018",
+      "return": -0.22203729791222593
+    },
+    {
+      "year": "2019",
+      "return": 0.3789300232275128
+    },
+    {
+      "year": "2020",
+      "return": 0.3630266548325669
+    },
+    {
+      "year": "2021",
+      "return": 0.056975213907000555
+    },
+    {
+      "year": "2022",
+      "return": 0.19129971694622783
+    },
+    {
+      "year": "2023",
+      "return": 0.15533584415234403
+    },
+    {
+      "year": "2024",
+      "return": 0.3100987276033016
+    },
+    {
+      "year": "2025",
+      "return": 0.45340049275243777
+    },
+    {
+      "year": "2026",
+      "return": 0.09582759096704319
+    }
+  ],
+  "rebalance_count": 27,
+  "executed_rebalance_count": 27,
+  "skipped_rebalance_dates": [],
+  "price_db": "market_data/market_data_merged.sqlite3",
+  "settings": {
+    "selection_mode": "hard_filter",
+    "top_n": 20,
+    "execution_lag_days": 1,
+    "buy_cost_bps": 0.0,
+    "sell_cost_bps": 0.0,
+    "entry_slippage_bps": 0.0,
+    "exit_slippage_bps": 0.0,
+    "primary_data_dir": "高质量股息数据_补列修复",
+    "fallback_data_dir": "高质量股息数据"
+  }
+}

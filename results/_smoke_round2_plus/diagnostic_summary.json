@@ -1,0 +1,186 @@
+{
+  "metrics": {
+    "annualized_return": 0.17654220333194504,
+    "annualized_volatility": 0.18173375475064382,
+    "sharpe": 0.9568310416869857,
+    "max_drawdown": -0.14734994213538466,
+    "total_return": 0.562753443592583
+  },
+  "selection_count_stats": {
+    "mean": 25.0,
+    "median": 25.0,
+    "min": 25,
+    "max": 25
+  },
+  "period_return_stats": {
+    "mean": 0.08466034136776394,
+    "win_rate": 0.5
+  },
+  "turnover_stats": {
+    "mean_prev_base": 0.46399999999999997,
+    "mean_union_base": 0.6278272462482989,
+    "observations": 5
+  },
+  "monthly_period_return_stats": {
+    "04": {
+      "count": 2,
+      "mean": -0.058716059043067426,
+      "win_rate": 0.0
+    },
+    "08": {
+      "count": 2,
+      "mean": 0.0509389819767081,
+      "win_rate": 0.5
+    },
+    "10": {
+      "count": 2,
+      "mean": 0.26175810116965115,
+      "win_rate": 1.0
+    }
+  },
+  "step_stats": [
+    {
+      "step": "selected",
+      "mean": 25.0,
+      "median": 25.0,
+      "min": 25,
+      "max": 25
+    },
+    {
+      "step": "step1_payout_ratio_gt_30",
+      "mean": 2592.5,
+      "median": 2592.5,
+      "min": 2291,
+      "max": 2894
+    },
+    {
+      "step": "step2_dividend_yield_top_30pct_for_3_periods",
+      "mean": 416.6666666666667,
+      "median": 414.5,
+      "min": 360,
+      "max": 489
+    },
+    {
+      "step": "step3_revenue_growth_between_0_and_cap",
+      "mean": 198.0,
+      "median": 193.5,
+      "min": 156,
+      "max": 267
+    },
+    {
+      "step": "step4_eps_growth_proxy_between_0_and_cap",
+      "mean": 121.5,
+      "median": 108.5,
+      "min": 105,
+      "max": 179
+    },
+    {
+      "step": "step5_roe_change_between_bounds",
+      "mean": 91.83333333333333,
+      "median": 86.0,
+      "min": 77,
+      "max": 129
+    },
+    {
+      "step": "step6_roe_between_bounds",
+      "mean": 72.83333333333333,
+      "median": 70.0,
+      "min": 60,
+      "max": 101
+    },
+    {
+      "step": "step7_dividend_stability_pass",
+      "mean": 49.166666666666664,
+      "median": 45.5,
+      "min": 44,
+      "max": 69
+    },
+    {
+      "step": "step8_dividend_coverage_gt_min",
+      "mean": 42.833333333333336,
+      "median": 40.0,
+      "min": 37,
+      "max": 60
+    },
+    {
+      "step": "step9_price_volatility_not_top_bucket",
+      "mean": 42.0,
+      "median": 39.0,
+      "min": 36,
+      "max": 58
+    },
+    {
+      "step": "step10_roe_volatility_not_top_bucket",
+      "mean": 41.0,
+      "median": 39.0,
+      "min": 34,
+      "max": 56
+    },
+    {
+      "step": "step11_scored_pool",
+      "mean": 41.0,
+      "median": 39.0,
+      "min": 34,
+      "max": 56
+    },
+    {
+      "step": "step12_top_n_selected",
+      "mean": 25.0,
+      "median": 25.0,
+      "min": 25,
+      "max": 25
+    }
+  ],
+  "turnover_rows": [
+    {
+      "rebalance_date": "20230831",
+      "previous_count": 25,
+      "current_count": 25,
+      "overlap_count": 15,
+      "buy_count": 10,
+      "sell_count": 10,
+      "turnover_prev_base": 0.4,
+      "turnover_union_base": 0.5714285714285714
+    },
+    {
+      "rebalance_date": "20231031",
+      "previous_count": 25,
+      "current_count": 25,
+      "overlap_count": 13,
+      "buy_count": 12,
+      "sell_count": 12,
+      "turnover_prev_base": 0.48,
+      "turnover_union_base": 0.6486486486486487
+    },
+    {
+      "rebalance_date": "20240430",
+      "previous_count": 25,
+      "current_count": 25,
+      "overlap_count": 10,
+      "buy_count": 15,
+      "sell_count": 15,
+      "turnover_prev_base": 0.6,
+      "turnover_union_base": 0.75
+    },
+    {
+      "rebalance_date": "20240831",
+      "previous_count": 25,
+      "current_count": 25,
+      "overlap_count": 12,
+      "buy_count": 13,
+      "sell_count": 13,
+      "turnover_prev_base": 0.52,
+      "turnover_union_base": 0.6842105263157895
+    },
+    {
+      "rebalance_date": "20241031",
+      "previous_count": 25,
+      "current_count": 25,
+      "overlap_count": 17,
+      "buy_count": 8,
+      "sell_count": 8,
+      "turnover_prev_base": 0.31999999999999995,
+      "turnover_union_base": 0.48484848484848486
+    }
+  ]
+}

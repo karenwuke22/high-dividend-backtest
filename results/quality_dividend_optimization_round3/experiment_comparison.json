@@ -1,0 +1,60 @@
+{
+  "experiments": [
+    {
+      "name": "soft_buffer_base",
+      "top_n": 25,
+      "keep_rank": 40,
+      "annualized_return": 0.16278372889137604,
+      "annualized_volatility": 0.1851835407807506,
+      "sharpe": 0.857071665660591,
+      "max_drawdown": -0.2546109024885659,
+      "total_return": 2.5799912044653412,
+      "avg_selected_count": 24.703703703703702,
+      "avg_turnover_prev_base": 0.6095927601809955,
+      "period_win_rate": 0.5925925925925926,
+      "output_dir": "results/quality_dividend_optimization_round3/soft_buffer_base"
+    },
+    {
+      "name": "soft_buffer_keep45",
+      "top_n": 25,
+      "keep_rank": 45,
+      "annualized_return": 0.15409652659580297,
+      "annualized_volatility": 0.18336084906625974,
+      "sharpe": 0.8253553708508841,
+      "max_drawdown": -0.24872588515873106,
+      "total_return": 2.3600150304442464,
+      "avg_selected_count": 24.703703703703702,
+      "avg_turnover_prev_base": 0.5819004524886877,
+      "period_win_rate": 0.5925925925925926,
+      "output_dir": "results/quality_dividend_optimization_round3/soft_buffer_keep45"
+    },
+    {
+      "name": "soft_buffer_top30",
+      "top_n": 30,
+      "keep_rank": 45,
+      "annualized_return": 0.14751534625370133,
+      "annualized_volatility": 0.17967365496922763,
+      "sharpe": 0.7975486566226243,
+      "max_drawdown": -0.2544006430525584,
+      "total_return": 2.2013913210500777,
+      "avg_selected_count": 29.40740740740741,
+      "avg_turnover_prev_base": 0.5930115635997989,
+      "period_win_rate": 0.5185185185185185,
+      "output_dir": "results/quality_dividend_optimization_round3/soft_buffer_top30"
+    },
+    {
+      "name": "soft_buffer_defensive_aug",
+      "top_n": 25,
+      "keep_rank": 45,
+      "annualized_return": 0.14149302807024355,
+      "annualized_volatility": 0.18234036240238624,
+      "sharpe": 0.7639989866709386,
+      "max_drawdown": -0.2599470458551417,
+      "total_return": 2.062062030883222,
+      "avg_selected_count": 24.51851851851852,
+      "avg_turnover_prev_base": 0.6104825609173435,
+      "period_win_rate": 0.5555555555555556,
+      "output_dir": "results/quality_dividend_optimization_round3/soft_buffer_defensive_aug"
+    }
+  ]
+}

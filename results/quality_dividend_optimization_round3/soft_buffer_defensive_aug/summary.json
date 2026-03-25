@@ -1,0 +1,60 @@
+{
+  "metrics": {
+    "annualized_return": 0.14149302807024355,
+    "annualized_volatility": 0.18234036240238624,
+    "sharpe": 0.7639989866709386,
+    "max_drawdown": -0.2599470458551417,
+    "total_return": 2.062062030883222
+  },
+  "yearly_returns": [
+    {
+      "year": "2017",
+      "return": 0.13840896722045937
+    },
+    {
+      "year": "2018",
+      "return": -0.1831499432290733
+    },
+    {
+      "year": "2019",
+      "return": 0.1876671755037853
+    },
+    {
+      "year": "2020",
+      "return": 0.11192989168777356
+    },
+    {
+      "year": "2021",
+      "return": 0.2110316657535467
+    },
+    {
+      "year": "2022",
+      "return": 0.03132664323856704
+    },
+    {
+      "year": "2023",
+      "return": 0.17737993751324566
+    },
+    {
+      "year": "2024",
+      "return": 0.20912345965496115
+    },
+    {
+      "year": "2025",
+      "return": 0.2922616886795779
+    },
+    {
+      "year": "2026",
+      "return": 0.08520475816288053
+    }
+  ],
+  "settings": {
+    "top_n": 25,
+    "keep_rank": 45,
+    "revenue_growth_cap": 28.0,
+    "eps_growth_cap": 80.0,
+    "aug_revenue_growth_cap": 15.0,
+    "aug_eps_growth_cap": 35.0,
+    "roe_change_max": 0.1
+  }
+}

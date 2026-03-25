@@ -1,0 +1,7 @@
+﻿rebalance_date,source_file,selection_mode,is_valid,invalid_reasons,selected_count,step1_payout_ratio_gt_30_count,step2_score_candidate_pool_count,step3_scored_pool_count,step4_top_n_selected_count
+20240430,高质量股息数据_补列修复/20240430.xlsx,score_top_n,True,,20,2894,206,206,20
+20240831,高质量股息数据_补列修复/20240831.xlsx,score_top_n,True,,20,2894,124,124,20
+20241031,高质量股息数据_补列修复/20241031.xlsx,score_top_n,True,,20,2894,136,136,20
+20250430,高质量股息数据/20250430.xlsx,score_top_n,True,,20,2569,138,138,20
+20250831,高质量股息数据_补列修复/20250831.xlsx,score_top_n,True,,20,2569,88,88,20
+20251031,高质量股息数据/20251031.xlsx,score_top_n,True,,20,2569,126,126,20

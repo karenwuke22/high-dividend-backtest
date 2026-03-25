@@ -1,0 +1,7 @@
+﻿rebalance_date,source_file,selection_mode,is_valid,invalid_reasons,selected_count,step1_payout_ratio_gt_30_count,step2_dividend_yield_top_30pct_for_3_periods_count,step3_revenue_growth_between_0_and_cap_count,step4_eps_growth_proxy_between_0_and_cap_count,step5_roe_change_between_bounds_count,step6_roe_between_bounds_count,step7_price_volatility_not_top_bucket_count,step8_scorable_pool_count,step9_buffer_selected_count
+20230430,高质量股息数据/20230430.xlsx,round3_soft_buffer,True,,25,2291,374,200,112,79,62,62,62,25
+20230831,高质量股息数据_补列修复/20230831.xlsx,round3_soft_buffer,True,,25,2291,362,134,88,69,59,57,57,25
+20231031,高质量股息数据_补列修复/20231031.xlsx,round3_soft_buffer,True,,25,2291,360,173,115,89,73,71,71,25
+20240430,高质量股息数据_补列修复/20240430.xlsx,round3_soft_buffer,True,,25,2894,489,275,187,135,105,102,102,25
+20240831,高质量股息数据_补列修复/20240831.xlsx,round3_soft_buffer,True,,25,2894,460,183,95,69,53,51,51,25
+20241031,高质量股息数据_补列修复/20241031.xlsx,round3_soft_buffer,True,,25,2894,455,204,114,81,60,57,57,25

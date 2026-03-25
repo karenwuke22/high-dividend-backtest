@@ -1,0 +1,665 @@
+{
+  "periods": [
+    {
+      "rebalance_date": "20170430",
+      "exec_date": "20170502",
+      "period_end": "20170831",
+      "portfolio_period_return": 0.04775629694106098,
+      "selected_count": 5,
+      "yield_trade_date": "20170428",
+      "cgb_2y": 3.2148,
+      "cgb_10y": 3.4668,
+      "cgb_spread_10y_2y": 0.2520000000000002,
+      "cgb_10y_change": null,
+      "cgb_spread_change": null
+    },
+    {
+      "rebalance_date": "20170831",
+      "exec_date": "20170901",
+      "period_end": "20171031",
+      "portfolio_period_return": 0.11652948358338988,
+      "selected_count": 7,
+      "yield_trade_date": "20170831",
+      "cgb_2y": 3.4795,
+      "cgb_10y": 3.6265,
+      "cgb_spread_10y_2y": 0.14700000000000024,
+      "cgb_10y_change": 0.15969999999999995,
+      "cgb_spread_change": -0.10499999999999998
+    },
+    {
+      "rebalance_date": "20171031",
+      "exec_date": "20171101",
+      "period_end": "20180427",
+      "portfolio_period_return": -0.0703537782864131,
+      "selected_count": 9,
+      "yield_trade_date": "20171031",
+      "cgb_2y": 3.6266,
+      "cgb_10y": 3.8917,
+      "cgb_spread_10y_2y": 0.26510000000000034,
+      "cgb_10y_change": 0.2652000000000001,
+      "cgb_spread_change": 0.1181000000000001
+    },
+    {
+      "rebalance_date": "20180430",
+      "exec_date": "20180502",
+      "period_end": "20180831",
+      "portfolio_period_return": -0.07921286656750492,
+      "selected_count": 19,
+      "yield_trade_date": "20180427",
+      "cgb_2y": 3.1038,
+      "cgb_10y": 3.6364,
+      "cgb_spread_10y_2y": 0.5326,
+      "cgb_10y_change": -0.2553000000000001,
+      "cgb_spread_change": 0.2674999999999996
+    },
+    {
+      "rebalance_date": "20180831",
+      "exec_date": "20180903",
+      "period_end": "20181031",
+      "portfolio_period_return": -0.06709264507860879,
+      "selected_count": 19,
+      "yield_trade_date": "20180831",
+      "cgb_2y": 3.0718,
+      "cgb_10y": 3.5751,
+      "cgb_spread_10y_2y": 0.5032999999999999,
+      "cgb_10y_change": -0.06130000000000013,
+      "cgb_spread_change": -0.029300000000000104
+    },
+    {
+      "rebalance_date": "20181031",
+      "exec_date": "20181101",
+      "period_end": "20190430",
+      "portfolio_period_return": 0.26479091478757266,
+      "selected_count": 14,
+      "yield_trade_date": "20181031",
+      "cgb_2y": 2.9415,
+      "cgb_10y": 3.5086,
+      "cgb_spread_10y_2y": 0.5670999999999999,
+      "cgb_10y_change": -0.0665,
+      "cgb_spread_change": 0.06380000000000008
+    },
+    {
+      "rebalance_date": "20190430",
+      "exec_date": "20190506",
+      "period_end": "20190830",
+      "portfolio_period_return": 0.03201741020507409,
+      "selected_count": 19,
+      "yield_trade_date": "20190430",
+      "cgb_2y": 2.8918,
+      "cgb_10y": 3.3869,
+      "cgb_spread_10y_2y": 0.4950999999999999,
+      "cgb_10y_change": -0.12170000000000014,
+      "cgb_spread_change": -0.07200000000000006
+    },
+    {
+      "rebalance_date": "20190831",
+      "exec_date": "20190902",
+      "period_end": "20191031",
+      "portfolio_period_return": 0.022684079998553264,
+      "selected_count": 13,
+      "yield_trade_date": "20190830",
+      "cgb_2y": 2.7013,
+      "cgb_10y": 3.0573,
+      "cgb_spread_10y_2y": 0.3560000000000003,
+      "cgb_10y_change": -0.32959999999999967,
+      "cgb_spread_change": -0.13909999999999956
+    },
+    {
+      "rebalance_date": "20191031",
+      "exec_date": "20191101",
+      "period_end": "20200430",
+      "portfolio_period_return": -0.052261950574447935,
+      "selected_count": 12,
+      "yield_trade_date": "20191031",
+      "cgb_2y": 2.7664,
+      "cgb_10y": 3.288,
+      "cgb_spread_10y_2y": 0.5215999999999998,
+      "cgb_10y_change": 0.23069999999999968,
+      "cgb_spread_change": 0.16559999999999953
+    },
+    {
+      "rebalance_date": "20200430",
+      "exec_date": "20200506",
+      "period_end": "20200831",
+      "portfolio_period_return": 0.25772023438343106,
+      "selected_count": 9,
+      "yield_trade_date": "20200430",
+      "cgb_2y": 1.3725,
+      "cgb_10y": 2.538,
+      "cgb_spread_10y_2y": 1.1654999999999998,
+      "cgb_10y_change": -0.75,
+      "cgb_spread_change": 0.6438999999999999
+    },
+    {
+      "rebalance_date": "20200831",
+      "exec_date": "20200901",
+      "period_end": "20201030",
+      "portfolio_period_return": 0.13313432835820893,
+      "selected_count": 1,
+      "yield_trade_date": "20200831",
+      "cgb_2y": 2.7775,
+      "cgb_10y": 3.0177,
+      "cgb_spread_10y_2y": 0.2402000000000002,
+      "cgb_10y_change": 0.47970000000000024,
+      "cgb_spread_change": -0.9252999999999996
+    },
+    {
+      "rebalance_date": "20201031",
+      "exec_date": "20201102",
+      "period_end": "20210430",
+      "portfolio_period_return": -0.040077931928417354,
+      "selected_count": 5,
+      "yield_trade_date": "20201030",
+      "cgb_2y": 2.8736,
+      "cgb_10y": 3.181,
+      "cgb_spread_10y_2y": 0.3073999999999999,
+      "cgb_10y_change": 0.1633,
+      "cgb_spread_change": 0.0671999999999997
+    },
+    {
+      "rebalance_date": "20210430",
+      "exec_date": "20210506",
+      "period_end": "20210831",
+      "portfolio_period_return": 0.11689894325691363,
+      "selected_count": 7,
+      "yield_trade_date": "20210430",
+      "cgb_2y": 2.6564,
+      "cgb_10y": 3.164,
+      "cgb_spread_10y_2y": 0.5076,
+      "cgb_10y_change": -0.016999999999999904,
+      "cgb_spread_change": 0.20020000000000016
+    },
+    {
+      "rebalance_date": "20210831",
+      "exec_date": "20210901",
+      "period_end": "20211029",
+      "portfolio_period_return": -0.0972385159603778,
+      "selected_count": 10,
+      "yield_trade_date": "20210831",
+      "cgb_2y": 2.4911,
+      "cgb_10y": 2.845,
+      "cgb_spread_10y_2y": 0.3539000000000003,
+      "cgb_10y_change": -0.31899999999999995,
+      "cgb_spread_change": -0.15369999999999973
+    },
+    {
+      "rebalance_date": "20211031",
+      "exec_date": "20211101",
+      "period_end": "20220429",
+      "portfolio_period_return": 0.17391300293965228,
+      "selected_count": 11,
+      "yield_trade_date": "20211029",
+      "cgb_2y": 2.5858,
+      "cgb_10y": 2.9732,
+      "cgb_spread_10y_2y": 0.38739999999999997,
+      "cgb_10y_change": 0.12819999999999965,
+      "cgb_spread_change": 0.03349999999999964
+    },
+    {
+      "rebalance_date": "20220430",
+      "exec_date": "20220505",
+      "period_end": "20220831",
+      "portfolio_period_return": 0.045968276798795005,
+      "selected_count": 12,
+      "yield_trade_date": "20220429",
+      "cgb_2y": 2.3471,
+      "cgb_10y": 2.8386,
+      "cgb_spread_10y_2y": 0.4914999999999998,
+      "cgb_10y_change": -0.13459999999999983,
+      "cgb_spread_change": 0.10409999999999986
+    },
+    {
+      "rebalance_date": "20220831",
+      "exec_date": "20220901",
+      "period_end": "20221031",
+      "portfolio_period_return": -0.07030086167457394,
+      "selected_count": 18,
+      "yield_trade_date": "20220831",
+      "cgb_2y": 2.0969,
+      "cgb_10y": 2.6225,
+      "cgb_spread_10y_2y": 0.5255999999999998,
+      "cgb_10y_change": -0.21609999999999996,
+      "cgb_spread_change": 0.03410000000000002
+    },
+    {
+      "rebalance_date": "20221031",
+      "exec_date": "20221101",
+      "period_end": "20230428",
+      "portfolio_period_return": 0.2466419787498857,
+      "selected_count": 12,
+      "yield_trade_date": "20221031",
+      "cgb_2y": 2.0782,
+      "cgb_10y": 2.6433,
+      "cgb_spread_10y_2y": 0.5651000000000002,
+      "cgb_10y_change": 0.02079999999999993,
+      "cgb_spread_change": 0.03950000000000031
+    },
+    {
+      "rebalance_date": "20230430",
+      "exec_date": "20230504",
+      "period_end": "20230831",
+      "portfolio_period_return": -0.027203027472809338,
+      "selected_count": 18,
+      "yield_trade_date": "20230428",
+      "cgb_2y": 2.3548,
+      "cgb_10y": 2.7788,
+      "cgb_spread_10y_2y": 0.42399999999999993,
+      "cgb_10y_change": 0.13549999999999995,
+      "cgb_spread_change": -0.14110000000000023
+    },
+    {
+      "rebalance_date": "20230831",
+      "exec_date": "20230901",
+      "period_end": "20231031",
+      "portfolio_period_return": -0.017352964540893856,
+      "selected_count": 12,
+      "yield_trade_date": "20230831",
+      "cgb_2y": 2.1497,
+      "cgb_10y": 2.5575,
+      "cgb_spread_10y_2y": 0.40779999999999994,
+      "cgb_10y_change": -0.22129999999999983,
+      "cgb_spread_change": -0.016199999999999992
+    },
+    {
+      "rebalance_date": "20231031",
+      "exec_date": "20231101",
+      "period_end": "20240430",
+      "portfolio_period_return": 0.17369602780860327,
+      "selected_count": 9,
+      "yield_trade_date": "20231031",
+      "cgb_2y": 2.3611,
+      "cgb_10y": 2.6938,
+      "cgb_spread_10y_2y": 0.3327,
+      "cgb_10y_change": 0.13629999999999987,
+      "cgb_spread_change": -0.07509999999999994
+    },
+    {
+      "rebalance_date": "20240430",
+      "exec_date": "20240506",
+      "period_end": "20240830",
+      "portfolio_period_return": -0.09126458902559742,
+      "selected_count": 22,
+      "yield_trade_date": "20240430",
+      "cgb_2y": 1.9032,
+      "cgb_10y": 2.3028,
+      "cgb_spread_10y_2y": 0.39959999999999996,
+      "cgb_10y_change": -0.391,
+      "cgb_spread_change": 0.06689999999999996
+    },
+    {
+      "rebalance_date": "20240831",
+      "exec_date": "20240902",
+      "period_end": "20241031",
+      "portfolio_period_return": 0.15276933794627534,
+      "selected_count": 8,
+      "yield_trade_date": "20240830",
+      "cgb_2y": 1.5197,
+      "cgb_10y": 2.1704,
+      "cgb_spread_10y_2y": 0.6506999999999998,
+      "cgb_10y_change": -0.13240000000000007,
+      "cgb_spread_change": 0.2510999999999999
+    },
+    {
+      "rebalance_date": "20241031",
+      "exec_date": "20241101",
+      "period_end": "20250430",
+      "portfolio_period_return": 0.05987720101109706,
+      "selected_count": 10,
+      "yield_trade_date": "20241031",
+      "cgb_2y": 1.4482,
+      "cgb_10y": 2.1476,
+      "cgb_spread_10y_2y": 0.6994000000000002,
+      "cgb_10y_change": -0.02279999999999971,
+      "cgb_spread_change": 0.04870000000000041
+    },
+    {
+      "rebalance_date": "20250430",
+      "exec_date": "20250506",
+      "period_end": "20250829",
+      "portfolio_period_return": 0.22966315527228298,
+      "selected_count": 9,
+      "yield_trade_date": "20250430",
+      "cgb_2y": 1.4507,
+      "cgb_10y": 1.6243,
+      "cgb_spread_10y_2y": 0.17359999999999998,
+      "cgb_10y_change": -0.5233000000000001,
+      "cgb_spread_change": -0.5258000000000003
+    },
+    {
+      "rebalance_date": "20250831",
+      "exec_date": "20250901",
+      "period_end": "20251031",
+      "portfolio_period_return": 0.20828897898781462,
+      "selected_count": 3,
+      "yield_trade_date": "20250829",
+      "cgb_2y": 1.4042,
+      "cgb_10y": 1.8379,
+      "cgb_spread_10y_2y": 0.4337000000000002,
+      "cgb_10y_change": 0.2136,
+      "cgb_spread_change": 0.2601000000000002
+    },
+    {
+      "rebalance_date": "20251031",
+      "exec_date": "20251103",
+      "period_end": "20260320",
+      "portfolio_period_return": 0.06587433308504709,
+      "selected_count": 11,
+      "yield_trade_date": "20251031",
+      "cgb_2y": 1.4022,
+      "cgb_10y": 1.7954,
+      "cgb_spread_10y_2y": 0.3932000000000002,
+      "cgb_10y_change": -0.04249999999999998,
+      "cgb_spread_change": -0.04049999999999998
+    }
+  ],
+  "regime_buckets": {
+    "cgb_10y": {
+      "high": {
+        "count": 13,
+        "avg_period_return": 0.046055791356541045,
+        "win_rate": 0.6153846153846154,
+        "annualized_return": 0.11019556820605603,
+        "annualized_volatility": 0.18668505980029718,
+        "sharpe": 0.7284420799618728,
+        "max_drawdown": -0.2014254459041258,
+        "total_return": 0.6855773328032146
+      },
+      "low_or_equal_median": {
+        "count": 14,
+        "avg_period_return": 0.08122425466921283,
+        "win_rate": 0.6428571428571429,
+        "annualized_return": 0.18537816755409198,
+        "annualized_volatility": 0.23470067626943825,
+        "sharpe": 1.135075737612604,
+        "max_drawdown": -0.12212240895311155,
+        "total_return": 1.7153983427018522
+      }
+    },
+    "cgb_spread_10y_2y": {
+      "flat": {
+        "count": 13,
+        "avg_period_return": 0.04976637909577686,
+        "win_rate": 0.6153846153846154,
+        "annualized_return": 0.06575198931560311,
+        "annualized_volatility": 0.19479831275485937,
+        "sharpe": 0.8076187201285847,
+        "max_drawdown": -0.13341932926531475,
+        "total_return": 0.7611598912313924
+      },
+      "steep_or_equal_median": {
+        "count": 14,
+        "avg_period_return": 0.07777870891135101,
+        "win_rate": 0.6428571428571429,
+        "annualized_return": 0.1357275793762973,
+        "annualized_volatility": 0.22743560426668738,
+        "sharpe": 1.0501947792522213,
+        "max_drawdown": -0.14099091090384086,
+        "total_return": 1.5988633506691086
+      }
+    },
+    "cgb_10y_change": {
+      "missing": {
+        "count": 1,
+        "avg_period_return": 0.04775629694106098,
+        "win_rate": 1.0,
+        "annualized_return": 0.1511070649837467,
+        "annualized_volatility": null,
+        "sharpe": null,
+        "max_drawdown": 0.0,
+        "total_return": 0.04775629694106098
+      },
+      "rising": {
+        "count": 10,
+        "avg_period_return": 0.0862307112165467,
+        "win_rate": 0.6,
+        "annualized_return": 0.09886817670898251,
+        "annualized_volatility": 0.1971643094833886,
+        "sharpe": 1.1626687325710192,
+        "max_drawdown": -0.11893890317733091,
+        "total_return": 1.1603290883843993
+      },
+      "falling_or_flat": {
+        "count": 16,
+        "avg_period_return": 0.05161259024359284,
+        "win_rate": 0.625,
+        "annualized_return": 0.09337621651944406,
+        "annualized_volatility": 0.2310099875285021,
+        "sharpe": 0.7808386389711505,
+        "max_drawdown": -0.21608502067031465,
+        "total_return": 1.0220972474385954
+      }
+    }
+  },
+  "overlays": {
+    "baseline_full": {
+      "count": 27,
+      "avg_period_return": 0.06429129085200048,
+      "win_rate": 0.6296296296296297,
+      "annualized_return": 0.186658303720052,
+      "annualized_volatility": 0.21001979165164458,
+      "sharpe": 0.9531798143571426,
+      "max_drawdown": -0.2014254459041258,
+      "total_return": 3.5770138959896594,
+      "avg_exposure": 1.0
+    },
+    "low_10y_75": {
+      "count": 27,
+      "avg_period_return": 0.05874753818871315,
+      "win_rate": 0.6296296296296297,
+      "annualized_return": 0.17111875102737129,
+      "annualized_volatility": 0.19351489236721103,
+      "sharpe": 0.9452750471397862,
+      "max_drawdown": -0.1538728501805957,
+      "total_return": 3.0710135988296168,
+      "avg_exposure": 0.8796296296296297
+    },
+    "low_10y_and_steep_75": {
+      "count": 27,
+      "avg_period_return": 0.05630885812724032,
+      "win_rate": 0.6296296296296297,
+      "annualized_return": 0.16516300084552027,
+      "annualized_volatility": 0.18120705545230242,
+      "sharpe": 0.9675747612187361,
+      "max_drawdown": -0.1538728501805957,
+      "total_return": 2.8906577949286394,
+      "avg_exposure": 0.8240740740740741
+    },
+    "low_10y_half": {
+      "count": 27,
+      "avg_period_return": 0.053203785525425804,
+      "win_rate": 0.6296296296296297,
+      "annualized_return": 0.15467672512289177,
+      "annualized_volatility": 0.18199468631220267,
+      "sharpe": 0.9102626859517495,
+      "max_drawdown": -0.10447444617887536,
+      "total_return": 2.5902740924609318,
+      "avg_exposure": 0.7592592592592593
+    },
+    "falling_10y_half": {
+      "count": 27,
+      "avg_period_return": 0.04832264062671408,
+      "win_rate": 0.6296296296296297,
+      "annualized_return": 0.13911827617720784,
+      "annualized_volatility": 0.17726684408116244,
+      "sharpe": 0.8488013466916153,
+      "max_drawdown": -0.17120817840398328,
+      "total_return": 2.1824755251949446,
+      "avg_exposure": 0.8148148148148148
+    },
+    "steep_spread_half": {
+      "count": 27,
+      "avg_period_return": 0.05231049588449866,
+      "win_rate": 0.6296296296296297,
+      "annualized_return": 0.1519847899726361,
+      "annualized_volatility": 0.18109540510458316,
+      "sharpe": 0.8994236853772766,
+      "max_drawdown": -0.17120817840398328,
+      "total_return": 2.5165635307130527,
+      "avg_exposure": 0.7592592592592593
+    },
+    "low_10y_and_steep_half": {
+      "count": 27,
+      "avg_period_return": 0.048326425402480166,
+      "win_rate": 0.6296296296296297,
+      "annualized_return": 0.1422639107233834,
+      "annualized_volatility": 0.15893914594457903,
+      "sharpe": 0.9467530475811996,
+      "max_drawdown": -0.10447444617887536,
+      "total_return": 2.261439047184115,
+      "avg_exposure": 0.6481481481481481
+    },
+    "low_10y_and_steep_zero": {
+      "count": 27,
+      "avg_period_return": 0.032361559952959834,
+      "win_rate": 0.2222222222222222,
+      "annualized_return": 0.09218885511804054,
+      "annualized_volatility": 0.14562580737013367,
+      "sharpe": 0.691948888784613,
+      "max_drawdown": -0.07030086167457394,
+      "total_return": 1.1896652565920767,
+      "avg_exposure": 0.2962962962962963
+    }
+  },
+  "holding_groups": {
+    "event": {
+      "count": 128,
+      "avg_holding_return": 0.03258480246149538,
+      "median_holding_return": -0.0033934673119626613,
+      "win_rate": 0.4921875
+    },
+    "non_event": {
+      "count": 176,
+      "avg_holding_return": 0.05222615976929474,
+      "median_holding_return": 0.00952937993379166,
+      "win_rate": 0.5284090909090909
+    },
+    "event_ex_within_30d": {
+      "count": 35,
+      "avg_holding_return": 0.07666959207985449,
+      "median_holding_return": 0.011334754244622935,
+      "win_rate": 0.5428571428571428
+    },
+    "event_ex_within_31_90d": {
+      "count": 90,
+      "avg_holding_return": 0.013684674880767266,
+      "median_holding_return": -0.011326713650565368,
+      "win_rate": 0.4666666666666667
+    },
+    "event_ex_over_90d": {
+      "count": 3,
+      "avg_holding_return": 0.08526608433581573,
+      "median_holding_return": 0.05119027434608503,
+      "win_rate": 0.6666666666666666
+    },
+    "august_holdings": {
+      "count": 91,
+      "avg_holding_return": -0.0011763567099943837,
+      "median_holding_return": -0.020645161290322456,
+      "win_rate": 0.42857142857142855
+    },
+    "non_august_holdings": {
+      "count": 213,
+      "avg_holding_return": 0.0632380624182008,
+      "median_holding_return": 0.013624622907506545,
+      "win_rate": 0.5492957746478874
+    }
+  },
+  "month_event_groups": {
+    "april": {
+      "all": {
+        "count": 120,
+        "avg_holding_return": 0.027104962009881398,
+        "median_holding_return": -0.010544742546932884,
+        "win_rate": 0.4666666666666667
+      },
+      "event": {
+        "count": 115,
+        "avg_holding_return": 0.029732420271955096,
+        "median_holding_return": -0.010957061337846463,
+        "win_rate": 0.46956521739130436
+      },
+      "non_event": {
+        "count": 5,
+        "avg_holding_return": -0.03332657801781371,
+        "median_holding_return": -0.004513506968656378,
+        "win_rate": 0.4
+      },
+      "event_ex_within_30d": {
+        "count": 30,
+        "avg_holding_return": 0.0857358387645149,
+        "median_holding_return": 0.024152540333235772,
+        "win_rate": 0.5666666666666667
+      },
+      "event_ex_within_31_90d": {
+        "count": 84,
+        "avg_holding_return": 0.010449852177087268,
+        "median_holding_return": -0.024887985199444074,
+        "win_rate": 0.44047619047619047
+      }
+    },
+    "august": {
+      "all": {
+        "count": 91,
+        "avg_holding_return": -0.0011763567099943837,
+        "median_holding_return": -0.020645161290322456,
+        "win_rate": 0.42857142857142855
+      },
+      "event": {
+        "count": 4,
+        "avg_holding_return": 0.012471751813499188,
+        "median_holding_return": 0.0004932021723229596,
+        "win_rate": 0.5
+      },
+      "non_event": {
+        "count": 87,
+        "avg_holding_return": -0.0018038559524538608,
+        "median_holding_return": -0.020645161290322456,
+        "win_rate": 0.42528735632183906
+      },
+      "event_ex_within_30d": {
+        "count": 1,
+        "avg_holding_return": -0.13089204189298598,
+        "median_holding_return": -0.13089204189298598,
+        "win_rate": 0.0
+      },
+      "event_ex_within_31_90d": {
+        "count": 3,
+        "avg_holding_return": 0.06025968304899424,
+        "median_holding_return": 0.1318784462376319,
+        "win_rate": 0.6666666666666666
+      }
+    },
+    "october": {
+      "all": {
+        "count": 93,
+        "avg_holding_return": 0.10986141778377427,
+        "median_holding_return": 0.0486802193852629,
+        "win_rate": 0.6559139784946236
+      },
+      "event": {
+        "count": 9,
+        "avg_holding_return": 0.07797104183806397,
+        "median_holding_return": 0.05119027434608503,
+        "win_rate": 0.7777777777777778
+      },
+      "non_event": {
+        "count": 84,
+        "avg_holding_return": 0.1132782437779575,
+        "median_holding_return": 0.04303907344241109,
+        "win_rate": 0.6428571428571429
+      },
+      "event_ex_within_30d": {
+        "count": 4,
+        "avg_holding_return": 0.06056315043811164,
+        "median_holding_return": 0.000692551557336496,
+        "win_rate": 0.5
+      },
+      "event_ex_within_31_90d": {
+        "count": 3,
+        "avg_holding_return": 0.05768470241558029,
+        "median_holding_return": 0.050338660977628624,
+        "win_rate": 1.0
+      }
+    }
+  }
+}
