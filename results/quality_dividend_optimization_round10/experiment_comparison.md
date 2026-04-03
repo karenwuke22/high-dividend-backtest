@@ -1,0 +1,7 @@
+# Round10 事件/非事件差异化止盈实验
+
+- `hybrid_non15_14_event25_12`: ann_return=`0.2434363327866611`, ann_vol=`0.17274906603543522`, sharpe=`1.2520539283874903`, max_dd=`-0.15563252131928573`, avg_early_exit_count=`2.5925925925925926`, output=`/mnt/c/Users/wuke/高股息回测/results/quality_dividend_optimization_round10/hybrid_non15_14_event25_12`
+- `hybrid_non15_14_event25_14`: ann_return=`0.24189400513422465`, ann_vol=`0.1729541178739819`, sharpe=`1.2435981253824946`, max_dd=`-0.15563252131928573`, avg_early_exit_count=`2.5925925925925926`, output=`/mnt/c/Users/wuke/高股息回测/results/quality_dividend_optimization_round10/hybrid_non15_14_event25_14`
+- `hybrid_non15_14_event30_14`: ann_return=`0.24189400513422465`, ann_vol=`0.1729541178739819`, sharpe=`1.2435981253824946`, max_dd=`-0.15563252131928573`, avg_early_exit_count=`2.5925925925925926`, output=`/mnt/c/Users/wuke/高股息回测/results/quality_dividend_optimization_round10/hybrid_non15_14_event30_14`
+- `tp_all_15_14`: ann_return=`0.23935006998534458`, ann_vol=`0.17274923883138937`, sharpe=`1.2329887303691982`, max_dd=`-0.15563252131928573`, avg_early_exit_count=`2.6296296296296298`, output=`/mnt/c/Users/wuke/高股息回测/results/quality_dividend_optimization_round10/tp_all_15_14`
+- `hybrid_non15_14_event999_14`: ann_return=`0.24464730479803776`, ann_vol=`0.17766757612700645`, sharpe=`1.2276237316666365`, max_dd=`-0.15563252131928573`, avg_early_exit_count=`2.5555555555555554`, output=`/mnt/c/Users/wuke/高股息回测/results/quality_dividend_optimization_round10/hybrid_non15_14_event999_14`

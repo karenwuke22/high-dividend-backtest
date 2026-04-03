@@ -1,0 +1,74 @@
+{
+  "metrics": {
+    "annualized_return": 0.1718943823258554,
+    "annualized_volatility": 0.15686145646300587,
+    "sharpe": 0.9841734200680848,
+    "max_drawdown": -0.14571877597476357,
+    "total_return": 2.8242385838029898
+  },
+  "yearly_returns": [
+    {
+      "year": "2017",
+      "return": 0.1693847159873818
+    },
+    {
+      "year": "2018",
+      "return": -0.09595264760038935
+    },
+    {
+      "year": "2019",
+      "return": 0.19783996331431908
+    },
+    {
+      "year": "2020",
+      "return": 0.17342065617134383
+    },
+    {
+      "year": "2021",
+      "return": 0.008117115166740962
+    },
+    {
+      "year": "2022",
+      "return": 0.06787460599569317
+    },
+    {
+      "year": "2023",
+      "return": 0.21681371005873284
+    },
+    {
+      "year": "2024",
+      "return": 0.35187990231751454
+    },
+    {
+      "year": "2025",
+      "return": 0.3731217750167728
+    },
+    {
+      "year": "2026",
+      "return": 0.05837933678543106
+    }
+  ],
+  "rebalance_count": 27,
+  "executed_rebalance_count": 27,
+  "avg_exposure": 0.8796296296296297,
+  "avg_armed_count": 3.5555555555555554,
+  "avg_early_exit_count": 3.2222222222222223,
+  "settings": {
+    "selection_mode": "hard_filter",
+    "overlay_mode": "low_10y_75",
+    "april_event_tilt_multiplier": 12.0,
+    "april_event_window_days": 20,
+    "take_profit_mode": "trailing_full",
+    "tp_activate_return": 0.2,
+    "tp_trailing_drawdown": 0.08,
+    "execution_lag_days": 1,
+    "buy_cost_bps": 0.0,
+    "sell_cost_bps": 0.0,
+    "entry_slippage_bps": 0.0,
+    "exit_slippage_bps": 0.0,
+    "primary_data_dir": "高质量股息数据_补列修复",
+    "fallback_data_dir": "高质量股息数据",
+    "price_db": "market_data/market_data_merged.sqlite3",
+    "round4_db": "market_data/tushare_round4.sqlite3"
+  }
+}

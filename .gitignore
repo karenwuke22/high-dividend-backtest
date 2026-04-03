@@ -13,4 +13,4 @@ market_data/
 
 results/**/*.sqlite3
 results/**/*.db
-
+results/_round*_smoke/

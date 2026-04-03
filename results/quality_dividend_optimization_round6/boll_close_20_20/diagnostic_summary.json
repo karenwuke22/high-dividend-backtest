@@ -1,0 +1,382 @@
+{
+  "metrics": {
+    "annualized_return": 0.13356548690669867,
+    "annualized_volatility": 0.14310298906746777,
+    "sharpe": 0.9476318556144591,
+    "max_drawdown": -0.1702305575273969,
+    "total_return": 1.8868192125505194
+  },
+  "selection_count_stats": {
+    "mean": 11.25925925925926,
+    "median": 11,
+    "min": 1,
+    "max": 22
+  },
+  "period_return_stats": {
+    "mean": 0.04298779513320933,
+    "win_rate": 0.5925925925925926
+  },
+  "turnover_stats": {
+    "mean_prev_base": 0.7906054450365596,
+    "mean_union_base": 0.8857039427553887,
+    "observations": 26
+  },
+  "monthly_period_return_stats": {
+    "04": {
+      "count": 9,
+      "mean": 0.037281746082529925,
+      "win_rate": 0.7777777777777778
+    },
+    "08": {
+      "count": 9,
+      "mean": 0.029661539971377757,
+      "win_rate": 0.3333333333333333
+    },
+    "10": {
+      "count": 9,
+      "mean": 0.062020099345720295,
+      "win_rate": 0.6666666666666666
+    }
+  },
+  "step_stats": [
+    {
+      "step": "selected",
+      "mean": 11.25925925925926,
+      "median": 11,
+      "min": 1,
+      "max": 22
+    },
+    {
+      "step": "step1_payout_ratio_gt_30",
+      "mean": 2041.5185185185185,
+      "median": 2038,
+      "min": 1246,
+      "max": 2894
+    },
+    {
+      "step": "step2_dividend_yield_top_30pct_for_3_periods",
+      "mean": 341.6296296296296,
+      "median": 321,
+      "min": 220,
+      "max": 504
+    },
+    {
+      "step": "step3_roe_top_40pct_and_change_gt_neg_5pct",
+      "mean": 162.92592592592592,
+      "median": 154,
+      "min": 81,
+      "max": 291
+    },
+    {
+      "step": "step4_roe_volatility_bottom_50pct",
+      "mean": 101.11111111111111,
+      "median": 93,
+      "min": 46,
+      "max": 180
+    },
+    {
+      "step": "step5_price_volatility_bottom_30pct",
+      "mean": 63.22222222222222,
+      "median": 62,
+      "min": 26,
+      "max": 105
+    },
+    {
+      "step": "step6_revenue_growth_gt_0",
+      "mean": 47.96296296296296,
+      "median": 48,
+      "min": 21,
+      "max": 68
+    },
+    {
+      "step": "step7_eps_growth_between_0_and_400",
+      "mean": 36.7037037037037,
+      "median": 35,
+      "min": 14,
+      "max": 61
+    },
+    {
+      "step": "step8_np2y_growth_change_gt_neg_10pct",
+      "mean": 19.703703703703702,
+      "median": 20,
+      "min": 5,
+      "max": 35
+    },
+    {
+      "step": "step9_eps_growth_change_gt_neg_10pct",
+      "mean": 11.25925925925926,
+      "median": 11,
+      "min": 1,
+      "max": 22
+    },
+    {
+      "step": "step10_pe_between_0_and_50_if_present",
+      "mean": 11.25925925925926,
+      "median": 11,
+      "min": 1,
+      "max": 22
+    }
+  ],
+  "turnover_rows": [
+    {
+      "rebalance_date": "20170831",
+      "previous_count": 5,
+      "current_count": 3,
+      "overlap_count": 0,
+      "buy_count": 3,
+      "sell_count": 5,
+      "turnover_prev_base": 1.0,
+      "turnover_union_base": 1.0
+    },
+    {
+      "rebalance_date": "20171031",
+      "previous_count": 3,
+      "current_count": 9,
+      "overlap_count": 1,
+      "buy_count": 8,
+      "sell_count": 2,
+      "turnover_prev_base": 0.6666666666666667,
+      "turnover_union_base": 0.9090909090909091
+    },
+    {
+      "rebalance_date": "20180430",
+      "previous_count": 9,
+      "current_count": 19,
+      "overlap_count": 5,
+      "buy_count": 14,
+      "sell_count": 4,
+      "turnover_prev_base": 0.4444444444444444,
+      "turnover_union_base": 0.782608695652174
+    },
+    {
+      "rebalance_date": "20180831",
+      "previous_count": 19,
+      "current_count": 15,
+      "overlap_count": 7,
+      "buy_count": 8,
+      "sell_count": 12,
+      "turnover_prev_base": 0.631578947368421,
+      "turnover_union_base": 0.7407407407407407
+    },
+    {
+      "rebalance_date": "20181031",
+      "previous_count": 15,
+      "current_count": 14,
+      "overlap_count": 7,
+      "buy_count": 7,
+      "sell_count": 8,
+      "turnover_prev_base": 0.5333333333333333,
+      "turnover_union_base": 0.6818181818181819
+    },
+    {
+      "rebalance_date": "20190430",
+      "previous_count": 14,
+      "current_count": 19,
+      "overlap_count": 5,
+      "buy_count": 14,
+      "sell_count": 9,
+      "turnover_prev_base": 0.6428571428571428,
+      "turnover_union_base": 0.8214285714285714
+    },
+    {
+      "rebalance_date": "20190831",
+      "previous_count": 19,
+      "current_count": 6,
+      "overlap_count": 1,
+      "buy_count": 5,
+      "sell_count": 18,
+      "turnover_prev_base": 0.9473684210526316,
+      "turnover_union_base": 0.9583333333333334
+    },
+    {
+      "rebalance_date": "20191031",
+      "previous_count": 6,
+      "current_count": 12,
+      "overlap_count": 0,
+      "buy_count": 12,
+      "sell_count": 6,
+      "turnover_prev_base": 1.0,
+      "turnover_union_base": 1.0
+    },
+    {
+      "rebalance_date": "20200430",
+      "previous_count": 12,
+      "current_count": 4,
+      "overlap_count": 0,
+      "buy_count": 4,
+      "sell_count": 12,
+      "turnover_prev_base": 1.0,
+      "turnover_union_base": 1.0
+    },
+    {
+      "rebalance_date": "20200831",
+      "previous_count": 4,
+      "current_count": 1,
+      "overlap_count": 0,
+      "buy_count": 1,
+      "sell_count": 4,
+      "turnover_prev_base": 1.0,
+      "turnover_union_base": 1.0
+    },
+    {
+      "rebalance_date": "20201031",
+      "previous_count": 1,
+      "current_count": 5,
+      "overlap_count": 0,
+      "buy_count": 5,
+      "sell_count": 1,
+      "turnover_prev_base": 1.0,
+      "turnover_union_base": 1.0
+    },
+    {
+      "rebalance_date": "20210430",
+      "previous_count": 5,
+      "current_count": 7,
+      "overlap_count": 1,
+      "buy_count": 6,
+      "sell_count": 4,
+      "turnover_prev_base": 0.8,
+      "turnover_union_base": 0.9090909090909091
+    },
+    {
+      "rebalance_date": "20210831",
+      "previous_count": 7,
+      "current_count": 10,
+      "overlap_count": 1,
+      "buy_count": 9,
+      "sell_count": 6,
+      "turnover_prev_base": 0.8571428571428572,
+      "turnover_union_base": 0.9375
+    },
+    {
+      "rebalance_date": "20211031",
+      "previous_count": 10,
+      "current_count": 10,
+      "overlap_count": 3,
+      "buy_count": 7,
+      "sell_count": 7,
+      "turnover_prev_base": 0.7,
+      "turnover_union_base": 0.8235294117647058
+    },
+    {
+      "rebalance_date": "20220430",
+      "previous_count": 10,
+      "current_count": 12,
+      "overlap_count": 5,
+      "buy_count": 7,
+      "sell_count": 5,
+      "turnover_prev_base": 0.5,
+      "turnover_union_base": 0.7058823529411764
+    },
+    {
+      "rebalance_date": "20220831",
+      "previous_count": 12,
+      "current_count": 16,
+      "overlap_count": 4,
+      "buy_count": 12,
+      "sell_count": 8,
+      "turnover_prev_base": 0.6666666666666667,
+      "turnover_union_base": 0.8333333333333334
+    },
+    {
+      "rebalance_date": "20221031",
+      "previous_count": 16,
+      "current_count": 12,
+      "overlap_count": 7,
+      "buy_count": 5,
+      "sell_count": 9,
+      "turnover_prev_base": 0.5625,
+      "turnover_union_base": 0.6666666666666667
+    },
+    {
+      "rebalance_date": "20230430",
+      "previous_count": 12,
+      "current_count": 17,
+      "overlap_count": 3,
+      "buy_count": 14,
+      "sell_count": 9,
+      "turnover_prev_base": 0.75,
+      "turnover_union_base": 0.8846153846153846
+    },
+    {
+      "rebalance_date": "20230831",
+      "previous_count": 17,
+      "current_count": 11,
+      "overlap_count": 3,
+      "buy_count": 8,
+      "sell_count": 14,
+      "turnover_prev_base": 0.8235294117647058,
+      "turnover_union_base": 0.88
+    },
+    {
+      "rebalance_date": "20231031",
+      "previous_count": 11,
+      "current_count": 8,
+      "overlap_count": 3,
+      "buy_count": 5,
+      "sell_count": 8,
+      "turnover_prev_base": 0.7272727272727273,
+      "turnover_union_base": 0.8125
+    },
+    {
+      "rebalance_date": "20240430",
+      "previous_count": 8,
+      "current_count": 21,
+      "overlap_count": 2,
+      "buy_count": 19,
+      "sell_count": 6,
+      "turnover_prev_base": 0.75,
+      "turnover_union_base": 0.9259259259259259
+    },
+    {
+      "rebalance_date": "20240831",
+      "previous_count": 21,
+      "current_count": 5,
+      "overlap_count": 1,
+      "buy_count": 4,
+      "sell_count": 20,
+      "turnover_prev_base": 0.9523809523809523,
+      "turnover_union_base": 0.96
+    },
+    {
+      "rebalance_date": "20241031",
+      "previous_count": 5,
+      "current_count": 10,
+      "overlap_count": 1,
+      "buy_count": 9,
+      "sell_count": 4,
+      "turnover_prev_base": 0.8,
+      "turnover_union_base": 0.9285714285714286
+    },
+    {
+      "rebalance_date": "20250430",
+      "previous_count": 10,
+      "current_count": 7,
+      "overlap_count": 2,
+      "buy_count": 5,
+      "sell_count": 8,
+      "turnover_prev_base": 0.8,
+      "turnover_union_base": 0.8666666666666667
+    },
+    {
+      "rebalance_date": "20250831",
+      "previous_count": 7,
+      "current_count": 1,
+      "overlap_count": 0,
+      "buy_count": 1,
+      "sell_count": 7,
+      "turnover_prev_base": 1.0,
+      "turnover_union_base": 1.0
+    },
+    {
+      "rebalance_date": "20251031",
+      "previous_count": 1,
+      "current_count": 10,
+      "overlap_count": 0,
+      "buy_count": 10,
+      "sell_count": 1,
+      "turnover_prev_base": 1.0,
+      "turnover_union_base": 1.0
+    }
+  ]
+}
